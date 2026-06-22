@@ -32,3 +32,6 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+# App secrets — real backend host (keep app_secrets.example.dart committed)
+lib/core/config/app_secrets.dart
